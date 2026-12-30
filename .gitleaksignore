@@ -1,0 +1,4 @@
+# Generated API client: curl example and PEM header constants.
+docs/swagger/generated/jira-v3-powershell/docs/IssueAttachmentsApi.md:curl-auth-user:24
+docs/swagger/generated/jira-v3-powershell/src/JiraApiReference/Private/RSAEncryptionProvider.cs:private-key:70
+docs/swagger/generated/ppdm-v2-powershell/src/PpdmApiReference/Private/RSAEncryptionProvider.cs:private-key:69
